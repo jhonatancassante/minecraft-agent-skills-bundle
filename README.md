@@ -74,7 +74,14 @@ cp -R .claude /path/to/your/project/
 
 ### Claude Code plugin
 
-Run Claude Code against the bundled plugin directory:
+Install from this fork's marketplace, inside Claude Code:
+
+```text
+/plugin marketplace add jhonatancassante/minecraft-agent-skills-bundle
+/plugin install minecraft-codex-skills@minecraft-agent-skills
+```
+
+Or run Claude Code against the bundled plugin directory:
 
 ```bash
 claude --plugin-dir ./plugins/minecraft-codex-skills
