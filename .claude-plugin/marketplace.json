@@ -1,0 +1,15 @@
+{
+  "name": "minecraft-agent-skills",
+  "description": "Minecraft skills and specialist agents for Claude Code.",
+  "owner": {
+    "name": "jhonatancassante",
+    "url": "https://github.com/jhonatancassante"
+  },
+  "plugins": [
+    {
+      "name": "minecraft-codex-skills",
+      "source": "./plugins/minecraft-codex-skills",
+      "description": "Minecraft Java and Bedrock skills: Paper plugins, datapacks, resource packs, server admin, testing and more."
+    }
+  ]
+}
